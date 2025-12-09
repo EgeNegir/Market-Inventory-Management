@@ -1,0 +1,137 @@
+KLENDİ: Süt (50 Adet) - Fiyat: 25.0
+EKLENDİ: Ekmek (100 Adet) - Fiyat: 10.0
+EKLENDİ: Konserve Ton Balığı (40 Adet) - Fiyat: 65.0
+EKLENDİ: Bebe Bisküvisi (20 Adet) - Fiyat: 35.0
+EKLENDİ: Islak Mendil (30 Adet) - Fiyat: 15.0
+EKLENDİ: Günlük Yaş Pasta (5 Adet) - Fiyat: 150.0
+EKLENDİ: 30'lu Yumurta (10 Adet) - Fiyat: 110.0
+EKLENDİ: Enerji İçeceği (2 Adet) - Fiyat: 25.0
+HATA: Antik Çikolata eklenemedi (Tarihi geçmiş).
+HATA: Kaçak Süt eklenemedi (Barkod 101 zaten var).
+HATA: Zarar Ürünü eklenemedi (Negatif Fiyat/Miktar).
+HATA: Küflü Peynir eklenemedi (Tarihi geçmiş).
+SATIŞ: Ekmek (5 Adet) satıldı. Kalan Stok: 95
+SATIŞ: Islak Mendil (2 Adet) satıldı. Kalan Stok: 28
+SATIŞ: Enerji İçeceği (1 Adet) satıldı. Kalan Stok: 1
+UYARI: Enerji İçeceği stoğu azaldı! Sipariş kuyruğuna eklendi.
+SİLİNDİ (SKT): Günlük Yaş Pasta tarihi geçtiği için imha edildi.
+SİLİNDİ (SKT): 30'lu Yumurta tarihi geçtiği için imha edildi.
+GÜNCELLEME: Ekmek fiyatı 12.5 TL yapıldı.
+GÜNCELLEME: Süt stoğu 200 adet yapıldı.
+EKLENDİ: Süt (50 Adet) - Fiyat: 25.0
+EKLENDİ: Ekmek (100 Adet) - Fiyat: 10.0
+EKLENDİ: Konserve Ton Balığı (40 Adet) - Fiyat: 65.0
+EKLENDİ: Bebe Bisküvisi (20 Adet) - Fiyat: 35.0
+EKLENDİ: Islak Mendil (30 Adet) - Fiyat: 15.0
+EKLENDİ: Günlük Yaş Pasta (5 Adet) - Fiyat: 150.0
+EKLENDİ: 30'lu Yumurta (10 Adet) - Fiyat: 110.0
+EKLENDİ: Enerji İçeceği (2 Adet) - Fiyat: 25.0
+HATA: Antik Çikolata eklenemedi (Tarihi geçmiş).
+HATA: Kaçak Süt eklenemedi (Barkod 101 zaten var).
+HATA: Zarar Ürünü eklenemedi (Negatif Fiyat/Miktar).
+HATA: Küflü Peynir eklenemedi (Tarihi geçmiş).
+SATIŞ: Ekmek (5 Adet) satıldı. Kalan Stok: 95
+SATIŞ: Islak Mendil (2 Adet) satıldı. Kalan Stok: 28
+SATIŞ: Enerji İçeceği (1 Adet) satıldı. Kalan Stok: 1
+UYARI: Enerji İçeceği stoğu azaldı! Sipariş kuyruğuna eklendi.
+SİLİNDİ (SKT): Günlük Yaş Pasta tarihi geçtiği için imha edildi.
+SİLİNDİ (SKT): 30'lu Yumurta tarihi geçtiği için imha edildi.
+GÜNCELLEME: Ekmek fiyatı 12.5 TL yapıldı.
+GÜNCELLEME: Süt stoğu 200 adet yapıldı.
+EKLENDİ: Süt (50 Adet) - Fiyat: 25.0
+EKLENDİ: Ekmek (100 Adet) - Fiyat: 10.0
+EKLENDİ: Konserve Ton Balığı (40 Adet) - Fiyat: 65.0
+EKLENDİ: Bebe Bisküvisi (20 Adet) - Fiyat: 35.0
+EKLENDİ: Islak Mendil (30 Adet) - Fiyat: 15.0
+EKLENDİ: Günlük Yaş Pasta (5 Adet) - Fiyat: 150.0
+EKLENDİ: 30'lu Yumurta (10 Adet) - Fiyat: 110.0
+EKLENDİ: Enerji İçeceği (2 Adet) - Fiyat: 25.0
+HATA: Antik Çikolata eklenemedi (Tarihi geçmiş).
+HATA: Kaçak Süt eklenemedi (Barkod 101 zaten var).
+HATA: Zarar Ürünü eklenemedi (Negatif Fiyat/Miktar).
+HATA: Küflü Peynir eklenemedi (Tarihi geçmiş).
+SATIŞ: Ekmek (5 Adet) satıldı. Kalan Stok: 95
+SATIŞ: Islak Mendil (2 Adet) satıldı. Kalan Stok: 28
+SATIŞ: Enerji İçeceği (1 Adet) satıldı. Kalan Stok: 1
+UYARI: Enerji İçeceği stoğu azaldı! Sipariş kuyruğuna eklendi.
+SİLİNDİ (SKT): Günlük Yaş Pasta tarihi geçtiği için imha edildi.
+SİLİNDİ (SKT): 30'lu Yumurta tarihi geçtiği için imha edildi.
+GÜNCELLEME: Ekmek fiyatı 12.5 TL yapıldı.
+GÜNCELLEME: Süt stoğu 200 adet yapıldı.
+EKLENDİ: Süt (50 Adet) - Fiyat: 25.0
+EKLENDİ: Ekmek (100 Adet) - Fiyat: 10.0
+EKLENDİ: Konserve Ton Balığı (40 Adet) - Fiyat: 65.0
+EKLENDİ: Bebe Bisküvisi (20 Adet) - Fiyat: 35.0
+EKLENDİ: Islak Mendil (30 Adet) - Fiyat: 15.0
+EKLENDİ: Günlük Yaş Pasta (5 Adet) - Fiyat: 150.0
+EKLENDİ: 30'lu Yumurta (10 Adet) - Fiyat: 110.0
+EKLENDİ: Enerji İçeceği (2 Adet) - Fiyat: 25.0
+HATA: Antik Çikolata eklenemedi (Tarihi geçmiş).
+HATA: Kaçak Süt eklenemedi (Barkod 101 zaten var).
+HATA: Zarar Ürünü eklenemedi (Negatif Fiyat/Miktar).
+HATA: Küflü Peynir eklenemedi (Tarihi geçmiş).
+SATIŞ: Ekmek (5 Adet) satıldı. Kalan Stok: 95
+SATIŞ: Islak Mendil (2 Adet) satıldı. Kalan Stok: 28
+SATIŞ: Enerji İçeceği (1 Adet) satıldı. Kalan Stok: 1
+UYARI: Enerji İçeceği stoğu azaldı! Sipariş kuyruğuna eklendi.
+SİLİNDİ (SKT): Günlük Yaş Pasta tarihi geçtiği için imha edildi.
+SİLİNDİ (SKT): 30'lu Yumurta tarihi geçtiği için imha edildi.
+GÜNCELLEME: Ekmek fiyatı 12.5 TL yapıldı.
+GÜNCELLEME: Süt stoğu 200 adet yapıldı.
+EKLENDİ: asd (123 Adet) - Fiyat: 12.0
+[05/12/2025 19:43:42] EKLENDİ: Süt
+[05/12/2025 19:43:42] EKLENDİ: Ekmek
+[05/12/2025 19:43:42] EKLENDİ: Yaş Pasta
+[05/12/2025 19:43:42] EKLENDİ: Pil
+[05/12/2025 19:43:42] EKLENDİ: Diş Fırçası
+[05/12/2025 19:43:42] EKLENDİ: Sıvı Sabun
+[05/12/2025 19:43:42] EKLENDİ: Sıvı Yağ
+[05/12/2025 19:43:42] EKLENDİ: Kuru Fasulye
+[05/12/2025 19:44:34] EKLENDİ: patlıcan
+[05/12/2025 19:52:30] SİLİNDİ (Sondan): patlıcan
+[05/12/2025 19:54:44] EKLENDİ: utku
+[05/12/2025 20:05:38] EKLENDİ (GUI): ege
+[05/12/2025 20:05:52] SİLİNDİ (GUI): ege
+[05/12/2025 20:09:02] EKLENDİ: ege
+[05/12/2025 20:09:34] SİLİNDİ (SKT): ege
+[05/12/2025 20:10:18] EKLENDİ: ege
+[05/12/2025 20:19:11] SİLİNDİ (SKT): ege
+[06/12/2025 17:58:23] EKLENDİ: ege
+[06/12/2025 17:59:30] SATIŞ: ege (1 adet)
+[06/12/2025 17:59:30] UYARI: ege stoğu azaldı.
+[06/12/2025 18:12:18] EKLENDİ: 1
+[06/12/2025 20:20:38] SATIŞ: 1 (1 adet)
+[06/12/2025 20:20:38] UYARI: 1 stoğu azaldı.
+[06/12/2025 20:22:44] EKLENDİ: Süt
+[06/12/2025 20:22:44] EKLENDİ: Ekmek
+[06/12/2025 20:22:44] EKLENDİ: Yaş Pasta
+[06/12/2025 20:22:44] EKLENDİ: Pil
+[06/12/2025 20:22:44] EKLENDİ: Diş Fırçası
+[06/12/2025 20:22:44] EKLENDİ: Sıvı Sabun
+[06/12/2025 20:22:44] EKLENDİ: Sıvı Yağ
+[06/12/2025 20:22:44] EKLENDİ: Kuru Fasulye
+[06/12/2025 20:24:36] SİLİNDİ (Barkod): Süt
+[06/12/2025 20:35:09] EKLENDİ (FX): berat
+[06/12/2025 20:35:49] SATIŞ: berat (2 adet)
+[06/12/2025 20:36:00] SİLİNDİ (FX Barkod): berat
+[06/12/2025 20:37:51] EKLENDİ (FX): fatih
+[06/12/2025 20:38:00] SİLİNDİ (FX SKT): fatih
+[06/12/2025 20:39:14] GÜNCELLEME (FX): Ekmek fiyatı 25.0 oldu.
+[06/12/2025 22:19:24] EKLENDİ (FX): mehmet
+[06/12/2025 22:19:46] SATIŞ: mehmet (2 adet)
+[06/12/2025 22:20:17] SATIŞ: Ekmek (50 adet)
+[06/12/2025 22:20:33] SİLİNDİ (FX Barkod): Sıvı Yağ
+[06/12/2025 22:20:52] SİLİNDİ (FX Baştan): Ekmek
+[06/12/2025 22:20:55] SİLİNDİ (FX Sondan): mehmet
+[06/12/2025 22:21:08] SİLİNDİ (FX SKT): Yaş Pasta
+[06/12/2025 22:22:20] SATIŞ: Kuru Fasulye (10 adet)
+[06/12/2025 22:22:20] UYARI: Kuru Fasulye stoğu azaldı.
+[06/12/2025 22:22:35] İPTAL (FX UNDO): Kuru Fasulye satışı geri alındı.
+[06/12/2025 23:15:05] EKLENDİ (FX): Portakal
+[06/12/2025 23:15:25] SATIŞ: Portakal (15 adet)
+[06/12/2025 23:15:40] İPTAL (FX UNDO): Portakal satışı geri alındı.
+[06/12/2025 23:15:48] SATIŞ: Portakal (48 adet)
+[06/12/2025 23:15:48] UYARI: Portakal stoğu azaldı.
+[06/12/2025 23:16:39] EKLENDİ (FX): Mandalina
+[06/12/2025 23:16:53] SİLİNDİ (FX SKT): Mandalina
+[06/12/2025 23:17:18] GÜNCELLEME (FX): Portakal stoğu 60 oldu.

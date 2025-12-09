@@ -1,0 +1,137 @@
+/*
+ * DARK MODE CSS STİL TANIMLARI
+ * MarketFX uygulaması için modern ve koyu tema
+ */
+
+.root {
+    -fx-background-color: #1E1E1E; /* Koyu Gri Arka Plan */
+    -fx-font-family: "Segoe UI", "Tahoma", "Arial";
+}
+
+/* Başlıklar ve Etiketler */
+.title-label {
+    -fx-font-size: 32px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ABB2BF; /* Açık Gri Metin */
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.5), 5, 0.0, 0, 1);
+}
+.subtitle-label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #5C6370; /* Daha soluk alt yazı */
+}
+.label {
+    -fx-text-fill: #ABB2BF;
+}
+
+.header {
+    -fx-font-weight: bold;
+    -fx-text-fill: #61AFEF; /* Mavi vurgu */
+}
+
+/* Düğmeler (Button) */
+.button {
+    -fx-background-color: #3C3F41; /* Düğme arka planı */
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 14px;
+    -fx-font-weight: 500;
+    -fx-background-radius: 6px;
+    -fx-border-radius: 6px;
+    -fx-padding: 10px 15px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.3), 5, 0.0, 0, 1);
+}
+
+.button:hover {
+    -fx-background-color: #55585A; /* Hover efekti */
+}
+
+/* Vurgu Renkleri */
+
+.primary {
+    -fx-background-color: #61AFEF; /* Mavi - Birincil eylem */
+    -fx-text-fill: #1E1E1E;
+}
+.primary:hover {
+    -fx-background-color: #4A90E2;
+}
+
+.success {
+    -fx-background-color: #98C379; /* Yeşil - Başarılı eylem */
+    -fx-text-fill: #1E1E1E;
+}
+.success:hover {
+    -fx-background-color: #7AA669;
+}
+
+.danger {
+    -fx-background-color: #E06C75; /* Kırmızı - Tehlikeli eylem */
+}
+.danger:hover {
+    -fx-background-color: #C0505A;
+}
+
+.warning {
+    -fx-background-color: #E5C07B; /* Sarı - Uyarı/Temizlik */
+    -fx-text-fill: #1E1E1E;
+}
+.warning:hover {
+    -fx-background-color: #C09A55;
+}
+
+/* Küçük Düğmeler (Popup İçin) */
+.primary-small {
+    -fx-background-color: #61AFEF; 
+    -fx-text-fill: #1E1E1E;
+    -fx-font-size: 12px;
+    -fx-padding: 6px 8px;
+    -fx-background-radius: 4px;
+}
+.danger-small {
+    -fx-background-color: #E06C75; 
+    -fx-font-size: 12px;
+    -fx-padding: 6px 8px;
+    -fx-background-radius: 4px;
+}
+.success-small {
+    -fx-background-color: #98C379; 
+    -fx-text-fill: #1E1E1E;
+    -fx-font-size: 12px;
+    -fx-padding: 6px 8px;
+    -fx-background-radius: 4px;
+}
+
+/* Form Alanları (Text Field, Text Area) */
+.text-field, .text-area {
+    -fx-background-color: #2C2C2C; /* Koyu giriş alanı */
+    -fx-text-fill: #FFFFFF;
+    -fx-background-radius: 4px;
+    -fx-border-color: #5C6370;
+    -fx-border-width: 1px;
+    -fx-border-radius: 4px;
+    -fx-padding: 8px;
+}
+
+.text-field:focused, .text-area:focused {
+    -fx-border-color: #61AFEF; /* Odaklandığında mavi kenarlık */
+    -fx-background-color: #383838;
+}
+
+/* Popup Pencereleri */
+.popup-root {
+    -fx-background-color: #282C34; /* Popup'lar için hafif farklı koyu ton */
+    -fx-border-color: #61AFEF;
+    -fx-border-width: 0 0 0 5px; /* Sol tarafta ince bir mavi şerit */
+    -fx-background-radius: 8px;
+    -fx-padding: 15px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.6), 20, 0.0, 0, 0);
+}
+
+/* Liste Görünümleri (TextArea) */
+.text-area {
+    -fx-font-family: "Consolas", "Monospace";
+    -fx-font-size: 13px;
+    -fx-border-width: 0;
+}
+.text-area .content {
+    -fx-background-color: #2C2C2C;
+}

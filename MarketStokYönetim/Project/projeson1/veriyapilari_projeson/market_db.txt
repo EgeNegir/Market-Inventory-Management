@@ -1,0 +1,5 @@
+104,Pil,Teknoloji,75.0,120,20291210
+105,Diş Fırçası,Temizlik,150.0,27,20260810
+106,Sıvı Sabun,Temizlik,50.0,20,20261203
+109,Kuru Fasulye,Gıda,150.0,10,20301210
+110,Portakal,Gıda,45.0,60,20260101

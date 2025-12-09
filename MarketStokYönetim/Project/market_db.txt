@@ -1,0 +1,7 @@
+105,Diş Fırçası,Temizlik,15.0,27,20260810
+106,Sıvı Sabun,Temizlik,50.0,20,20261203
+109,Kuru Fasulye,Gıda,150.0,10,20301210
+110,Portakal,Gıda,45.0,60,20260101
+112,Pil,Teknoloji,120.0,60,20260402
+113,Deodorant,Kişisel Bakım,165.0,160,20270603
+119,Mandalina,Gıda,45.0,180,20260302

@@ -1,0 +1,50 @@
+/* dark_mode.css */
+
+/* Genel Arkaplan */
+.root {
+    -fx-background-color: #212121; /* Koyu Gri Arkaplan */
+}
+
+/* Tüm Kontrollerin Yazı Rengi */
+.label, .button, .text-field, .text-area {
+    -fx-text-fill: #E0E0E0; /* Açık Gri Yazı */
+}
+
+/* Düğmeler (Button) */
+.button {
+    -fx-background-color: #383838; /* Koyu Gri Düğme Arkaplanı */
+    -fx-border-color: #555555;
+    -fx-border-radius: 3;
+}
+
+/* Düğmelerin Üzerine Gelindiğinde (Hover) */
+.button:hover {
+    -fx-background-color: #4A4A4A;
+}
+
+/* Metin Alanları (TextField ve TextArea) */
+.text-field, .text-area {
+    -fx-background-color: #333333; /* Daha koyu metin alanı */
+    -fx-border-color: #555555;
+    -fx-control-inner-background: #333333; /* İç metin arkaplanı */
+}
+
+/* VBox ve HBox düzenleyicileri (Kontrol grupları) */
+.vbox, .hbox, .grid-pane {
+    -fx-background-color: transparent;
+}
+
+/* Alert/Popup Pencereleri */
+.dialog-pane {
+    -fx-background-color: #212121;
+    -fx-border-color: #555555;
+}
+
+.dialog-pane > .header-panel {
+    -fx-background-color: #383838;
+}
+
+.dialog-pane > .header-panel > .label {
+    -fx-font-size: 1.1em;
+    -fx-text-fill: #E0E0E0;
+}
